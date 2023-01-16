@@ -15,7 +15,10 @@
   ## Scale Drawing Top View
   ## Sensors and Controls and Motors 
   * (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
-  ## Schedule/Rough BOM/Estimated Weight
+  ## Schedule/Rough BOM/Estimated Weight 
+  * create subsystems with Robot builder
+  * Add the elements to the subsystems
+  *
 # [Build Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
   ## Scale drawings of drivetrain and each Game element
   ## Prototype drivetrain and game elements
