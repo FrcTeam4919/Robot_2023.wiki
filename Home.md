@@ -48,10 +48,10 @@
     place game piece
     locate the charging station
     drive on/to the charging station
-  *Gyro : 
+  * Gyro : 
     level the charging station 
     course correction
-  *Auto : 
+  * Auto : 
     middle spawn station A , score move forward dock and engage
     side spawn , score leave community get new game piece score
   * vacuum : 
