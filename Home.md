@@ -13,7 +13,7 @@
   ## Description of Design (Drivetrain, Game Elements, Motors, Pneumatics, Operator Interface)
   ## Scale Drawing Side View
   ## Scale Drawing Top View
-  ## Sensors and Control Signals Map 
+  ## Sensors and Controls and Motors 
   * (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
   ## Schedule/Rough BOM/Estimated Weight
 # [Build Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
