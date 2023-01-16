@@ -1,0 +1,25 @@
+# Define Requirements 
+  ## Game Decomposition - scoring points, ranking points, and how Team Ronin want to play the game
+  ## Use Cases (Verbs: What will the Robot, Human Players, and Operators do? autonomous and teleop)
+  ## Prioritize Use Cases by difficulty to do during game, complexity to implement, points and ranking points earned
+# Alternative Designs (Include drivetrain type and game elements in rough top and side views)
+  ## Consider First, Second, Third, ...  Alternative Designs
+# Final Design
+  ## Description of Design (Drivetrain, Game Elements, Motors, Pneumatics, Operator Interface)
+  ## Scale Drawing Side View
+  ## Scale Drawing Top View
+  ## Sensors and Control Signals Map (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
+  ## Schedule/Rough BOM/Estimated Weight
+# [Build Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
+  ## Scale drawings of drivetrain and each Game element
+  ## Prototype drivetrain and game elements
+  ## Updated materials to BOM
+# [Control System Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
+  ## Power, signal, and pneumatic Schematics
+  ## Physical layout drawing
+  ## Updated materials to BOM
+# [Software Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
+  ## Create Repository: Robot_YEAR e.g. Robot_2020
+  ## Update software: Development computers, driver stations, control components: RoboRio, Radio, PCM, etc.
+  ## Define subsystems, and commands for RobotBuilder from Sensors and Control Signals Map
+# [Final BOM, Name, Pictures](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
