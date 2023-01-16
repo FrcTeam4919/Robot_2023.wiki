@@ -28,6 +28,35 @@
   * Create Repository: Robot_YEAR e.g. Robot_2020
   * Update software: Development computers, driver stations, control components: RoboRio, Radio, PCM, etc.
   ## Define subsystems
+  * drive train : 
+     forward
+     turning
+     back
+  * Telescoping arm : 
+    up, down
+    out, in
+    extend 1-2
+  * Claw :
+    open, close x 2
+    cone or cube choose
+  * Limelight : 
+    find location
+    find pieces
+    find grids 
+    move to grid
+    line up to target
+    place game piece
+    locate the charging station
+    drive on/to the charging station
+  *Gyro : 
+    level the charging station 
+    course correction
+  *Auto : 
+    middle spawn station A , score move forward dock and engage
+    side spawn , score leave community get new game piece score
+  * vacuum : 
+    create vacuum
+    destroy vacuum
   ## Define Commands
   ## Sensors and Control Signals Map
 # [Final BOM, Name, Pictures](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
