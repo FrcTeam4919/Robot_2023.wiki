@@ -17,8 +17,22 @@
   * (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
   ## Schedule/Rough BOM/Estimated Weight 
   * create subsystems with Robot builder
-  * Add the elements to the subsystems
-  *
+  * Add the elements to the subsystems : 
+    controllers, actuators, sensors, etcetera
+  * Add commands to robot builder using those
+  * Write code for the commands
+  * Write code for lime-light
+  * Create the auto command sequences 
+  * Integrate software with hardware
+  * Integrate software components together
+  * ass/m operator interfaces to commands
+  * Teams : 
+    1, drivetrain and gyro
+    2, arm, claw, and vacuum
+    3, auto
+    4, lime-light
+  * Note : 
+    arm, claw, and drivetrain require total of 4 motor controllers [in two groups]
 # [Build Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
   ## Scale drawings of drivetrain and each Game element
   ## Prototype drivetrain and game elements
