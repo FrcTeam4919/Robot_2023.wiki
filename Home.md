@@ -40,11 +40,10 @@
 # [Control System Implementation](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
   ## Power, signal, and pneumatic Schematics
 ### Control Components by Subsystem 
-|  Subsystem |Component Type   |Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
+|  Subsystem | Controller Type   | Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
 |------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
-|Drive Train |   8 Motors      | 4 ??/ Encoder|4 CIM |   No    |  Unknown   | DFR, DFL, DBR, DBL, SFR, SFL, SBR, SBL |
-|            |   4 Motors      | 4 Andy Mark Red Line |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
-|            |   3 Motors       |         2 CIMs       |     1 PG or Red Line   |      No        | Unknown         | SA, SB, LDR |
+| Drive Train |   4 Motors?      | 4 ??/ Encoder|4 CIM |          |          | DFR, DFL, DBR, DBL, SFR, SFL, SBR, SBL |
+|            |         |  Andy Mark Red Line |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
 
 
  ### Motor connections
@@ -52,7 +51,7 @@
 |---------------|----------------------|-----------------------|------------------------|-----------|--------|----------|
 
 
-
+### Encoder Connections
 
 
  ### Pneumatic Connections
