@@ -5,9 +5,15 @@
  * (Verbs: What will the Robot, Human Players, and Operators do? autonomous and teleop)
  * Prioritize Use Cases by difficulty to do during game, complexity to implement, points and ranking points earned
 # Alternative Designs (Include drivetrain type and game elements in rough top and side views)
-  ## First 
-  ## Second 
-  ## Third
+  ## First : 
+   ![image](https://user-images.githubusercontent.com/99619520/220207974-af03fa7e-1f68-4b3b-ac5a-d9d0ec56b328.png)
+
+  ## Second : 
+   ![image](https://user-images.githubusercontent.com/99619520/220212008-0289e915-33c5-472e-9b4a-ba03b578afb0.png)
+
+  ## Third : 
+   ![image](https://user-images.githubusercontent.com/99619520/220212298-79776660-29bf-44fe-bc54-ba32c729bd07.png)
+
   ## Alternative Designs
 # Final Design
   ## Description of Design (Drivetrain, Game Elements, Motors, Pneumatics, Operator Interface)
