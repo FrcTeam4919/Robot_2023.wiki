@@ -79,7 +79,12 @@
 
 
  ### Pneumatic Connections
-| single/double solenoid | Functions |
+| single/double solenoid | Functions | Pneumatic hub Ports | Software ID | 
+|------------------------|-----------|----------|-------------|
+| double solenoid | Raise/lower front arm 1| 0forward,1backward | front1 |
+| double solenoid | Raise/Lower front arm 2| 2forward,3backward | front2 |
+| double solenoid | Raise/Lower back arm 1 | 4forward,5backward | back1 |
+| double solenoid | raise/Lower back arm 2 | 6forward,7backward | back2 |
 
   ## Physical layout drawing
 
