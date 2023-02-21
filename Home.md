@@ -60,9 +60,9 @@
 ### Control Components by Subsystem 
 |  Subsystem | Controller Type   | Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
 |------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
-| Drive Train |   6 Motors      | 6 / Encoder|4 CIM |          |          | DFR, DFL, DBR, DBL, SFR, SFL, SBR, SBL |
-|            |         |  Andy Mark Red Line |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
-
+| Drive Train |   victorspx     | 6 motors / Encoder|4 CIM |          |          | DFR, DFL, DBR, DBL, SFR, SFL, SBR, SBL |
+|     arm       |    sparkmax   | Andy Mark Red Line/encoder |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
+|    claw       |double solinoid|           N/A              |         N/A      |                                 |      |       N/A          |     
 
  ### Motor connections
 | PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
