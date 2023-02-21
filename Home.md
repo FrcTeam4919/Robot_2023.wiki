@@ -162,5 +162,27 @@
     create vacuum
     destroy vacuum
   ## Define Commands
+  * out : 
+    extend arm
+  * in : 
+    retract arm
+  * tiltUpFront : 
+    extend front pistons
+  * tiltDownFront : 
+    retract front pistons
+  * tiltUpBack : 
+    extend back pistons
+  * tiltDownBack : 
+    retract back pistons
+  * close : 
+    close claw 
+  * open : 
+    open claw
+  * default drive : 
+    rotate drive train motors 
+  * aim cone : 
+    aim robot at peg using limelight
+  * autonomousCommand : 
+    autonomus commands
   ## Sensors and Control Signals Map
 # [Final BOM, Name, Pictures](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
