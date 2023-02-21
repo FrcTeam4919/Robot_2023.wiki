@@ -65,7 +65,7 @@
 |    claw       |double solinoid|           N/A              |         N/A      |                                 |      |       N/A          |     
 
  ### Motor connections
-| PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
+| WPI/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
 |---------------|----------------------|-----------------------|------------------------|-----------|--------|----------|
 | CAN           | extend/retract arm |         Sparkmax      | Andy Mark Red Line   |   12 | 5 channel A, 6 channel B| armMotor |
 | WPI |   drive forward/backward |  VictorSPX | CIM | 0 | | Left1 | 
@@ -78,6 +78,18 @@
 
   ## Physical layout drawing
 
+ ###  Controls layout Table
+| Action | Button ID| command name | 
+|--------|----------|--------------|
+|  shift  | joystick 1      |   shifter    |
+| open claw | buttonBoard 4 | open |
+| close claw | buttonBoard 1 | close |
+| Retract arm | buttonBoard 6 | in |
+| extend arm | buttonBoard 15 | out |
+| Extend front pistons | buttonBoard 5 | tiltupfront |
+|retract front pistons | buttonBoard 2 | tiltdownfront |
+| Extend back pistons | buttonBoard 14 | tiltupback |
+| Retract back pistons | buttonBoard 3 | tiltdownback|
 
   ## Updated Electronic Components to BOM 
 | Component       | Weight | Length   | Width    | Height           | Bolt Size        | Drill Size |Cost | KOP?|
