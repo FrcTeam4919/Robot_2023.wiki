@@ -76,15 +76,22 @@
 | WPI |   drive forward/backward |  VictorSPX | CIM | 13 |2A, 3B | right3 | 
 
 ### Encoder Connections
-
+| function | dio ports | Software ID |
+|----------|-----------|-------------|
+| measure arm distance out/in| 4channalA, 5channelB | armEncoder |
+| measure drive train distance left | 0channalA, 1channalB |quadratureEncoderleft |
+| measure drive train distance right | 2channalA, 3channalB | quadratureEncoderRight |
 
  ### Pneumatic Connections
-| single/double solenoid | Functions | Pneumatic hub Ports | Software ID | 
+| single/double solenoid | Function(s) | Pneumatic hub Port(s) | Software ID | 
 |------------------------|-----------|----------|-------------|
 | double solenoid | Raise/lower front arm 1| 0forward,1backward | front1 |
 | double solenoid | Raise/Lower front arm 2| 2forward,3backward | front2 |
 | double solenoid | Raise/Lower back arm 1 | 4forward,5backward | back1 |
 | double solenoid | raise/Lower back arm 2 | 6forward,7backward | back2 |
+| single solenoid | shift right side drive train | 11 | rightShift |
+| single solenoid | shift left side drive train | 13 | leftShift |
+| double solenoid | open/close claw | 9forward,10reverse | openAndClose |
 
   ## Physical layout drawing
 
