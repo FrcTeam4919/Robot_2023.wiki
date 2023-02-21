@@ -67,7 +67,7 @@
  ### Motor connections
 | PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
 |---------------|----------------------|-----------------------|------------------------|-----------|--------|----------|
-
+| 
 
 ### Encoder Connections
 
