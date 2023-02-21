@@ -68,13 +68,18 @@
 | WPI/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
 |---------------|----------------------|-----------------------|------------------------|-----------|--------|----------|
 | CAN           | extend/retract arm |         Sparkmax      | Andy Mark Red Line   |   12 | 5 channel A, 6 channel B| armMotor |
-| WPI |   drive forward/backward |  VictorSPX | CIM | 0 | | Left1 | 
+| WPI |   drive forward/backward |  VictorSPX | CIM | 0 |0A, 1B | Left1 | 
+| WPI |   drive forward/backward |  VictorSPX | CIM | 1 |0A, 1B | Left2 | 
+| WPI |   drive forward/backward |  VictorSPX | CIM | 2 |0A, 1B | Left3 | 
+| WPI |   drive forward/backward |  VictorSPX | CIM | 15 |2A, 3B | right1 | 
+| WPI |   drive forward/backward |  VictorSPX | CIM | 14 |2A, 3B | right2 | 
+| WPI |   drive forward/backward |  VictorSPX | CIM | 13 |2A, 3B | right3 | 
 
 ### Encoder Connections
 
 
  ### Pneumatic Connections
-
+| single/double solenoid | Functions |
 
   ## Physical layout drawing
 
