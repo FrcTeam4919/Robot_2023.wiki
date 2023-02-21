@@ -62,7 +62,7 @@
 |------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
 | Drive Train |   victorspx     | 6 motors / Encoder|4 CIM |          |          | DFR, DFL, DBR, DBL, SFR, SFL, SBR, SBL |
 |     arm       |    sparkmax   | Andy Mark Red Line/encoder |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
-|    claw       |double solinoid|           N/A              |         N/A      |                                 |      |       N/A          |     
+|    claw       |double solinoid|           N/A              |         N/A      |    no,it is pneumatically connected      |      |       N/A          |     
 
  ### Motor connections
 | WPI/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
