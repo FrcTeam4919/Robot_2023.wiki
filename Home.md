@@ -62,7 +62,7 @@
 |------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
 | Drive Train |   6 Motors      | 6 / Encoder|4 CIM |          |          | DFR, DFL, DBR, DBL, SFR, SFL, SBR, SBL |
 |            |         |  Andy Mark Red Line |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
-|------------|---------|---------------------|------------------|---------------------------------|------|--------------------|
+
 
  ### Motor connections
 | PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
