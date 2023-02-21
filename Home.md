@@ -67,7 +67,8 @@
  ### Motor connections
 | PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
 |---------------|----------------------|-----------------------|------------------------|-----------|--------|----------|
-| 
+| CAN           | extend/retract arm |         Sparkmax      | Andy Mark Red Line   |   12 | 5 channel A, 6 channel B| armMotor |
+| WPI |   drive forward/backward |  VictorSPX | CIM | 0 | | Left1 | 
 
 ### Encoder Connections
 
