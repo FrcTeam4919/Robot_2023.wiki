@@ -14,13 +14,25 @@
   ## Third : 
    ![image](https://user-images.githubusercontent.com/99619520/220212298-79776660-29bf-44fe-bc54-ba32c729bd07.png)
 
-  ## Alternative Designs
 # Final Design
   ## Description of Design (Drivetrain, Game Elements, Motors, Pneumatics, Operator Interface)
   ## Scale Drawing Side View
   ## Scale Drawing Top View
   ## Sensors and Controls and Motors 
-  * (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
+  * camera
+  * limelight 
+  * gyro
+  * double solenoids
+  * pistons
+  * compressor
+  * air tanks 
+  * victor spx motor controllers
+  * spark max motor controllers
+  * brushed motors  
+  * international enterprises Roborio
+  * extreme 3d pro joystick
+  * button board
+  * Lenovo idea pad laptop
   ## Schedule/Rough BOM/Estimated Weight 
   * create subsystems with Robot builder
   * Add the elements to the subsystems : 
