@@ -1,5 +1,9 @@
 # Gryos
+## Software
 https://docs.wpilib.org/en/stable/docs/software/hardware-apis/sensors/gyros-software.html
+
+## Hardware
+https://docs.wpilib.org/en/stable/docs/hardware/sensors/gyros-hardware.html#gyroscopes-hardware
 
 # ADIS16448
 The ADIS16448 is now built into WPILib. This is however no longer supported as of 2021 season. The ADIS16448 IMU is being phase out in favor of the newer ADIS16470 with updated features. Documentation exists for 2020 at https://wiki.analog.com/first/adis16448_imu_frc.
