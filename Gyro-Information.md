@@ -1,5 +1,8 @@
+# Gryos
+https://docs.wpilib.org/en/stable/docs/software/hardware-apis/sensors/gyros-software.html
+
 # ADIS16448
-This is no longer supported as of 2021 season. Code exists for 2020, but will not import into 2023 VSCode.
+The ADIS16448 is now built into WPILib. This is however no longer supported as of 2021 season. The ADIS16448 IMU is being phase out in favor of the newer ADIS16470 with updated features. Documentation exists for 2020 at https://wiki.analog.com/first/adis16448_imu_frc.
 
 # ADXRS450 Gyro Board for FIRST Robotics
 ## Overview
@@ -8,5 +11,5 @@ https://wiki.analog.com/first/adxrs450_gyro_board_frc
 ## Gyro FRC Java
 https://wiki.analog.com/first/adxrs450_gyro_board_frc/java
 
-# AutoBalance
+# AutoBalance Example
 https://pdocs.kauailabs.com/navx-mxp/examples/automatic-balancing/
