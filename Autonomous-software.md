@@ -22,9 +22,9 @@ place cones and cubes using limelight
 move forward( or back for X seconds, encoder rotations or feet,) untill flush with game pieces  
  *driveTrain.java  
 turn X degrees     
- *driveTrain.java
+    *driveTrain.java
 Move forward until can grab piece
- *driveTrain.java & arm.java & claw.java
+    *driveTrain.java & arm.java & claw.java
 move back untill flush with scoring area     
     *driveTrain.java
 move forward until limelight engages and scores              
