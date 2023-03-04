@@ -186,3 +186,7 @@
     autonomus commands
   ## Sensors and Control Signals Map
 # [Final BOM, Name, Pictures](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
+## Name
+## BOM
+## Pictures
+
