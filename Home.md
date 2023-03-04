@@ -188,5 +188,6 @@
 # [Final BOM, Name, Pictures](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
 ## Name
 ## BOM
+[2023 BOM](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019BillofMaterial-Template.xlsx)
 ## Pictures
 
