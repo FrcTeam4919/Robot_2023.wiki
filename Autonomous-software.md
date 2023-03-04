@@ -2,8 +2,14 @@ Middle spawn, move forward till limelight scores then move backward for X encode
 
 Side spawn: move forward till limelight scores then move baackward until out of community: alternate choice for leaving community: dock and engage (but probably not) alternate choice 2: score with limelight and then naviagate to block or cone and bring back and score
 
-commands
-move forward for X seconds, encoder rotations or feet,   
-rotate X degrees,    
-enable gyro,   
-enable limelight to place cones and cubes
+commands for situation 1
+place cones and cubes using limelight
+move forward( or back for X seconds, encoder rotations or feet,)
+enable gyro,
+
+Commands for situation 2 
+place cones and cubes using limelight
+move forward( or back for X seconds, encoder rotations or feet,)
+turn 90 degrees 
+
+<img width="768" alt="Untitled" src="https://user-images.githubusercontent.com/114313187/222925852-701b52c5-bbf9-4a7a-aa5d-04011900c54e.png">
