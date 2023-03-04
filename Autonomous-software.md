@@ -9,7 +9,10 @@ enable gyro,
 
 Commands for situation 2 
 place cones and cubes using limelight
-move forward( or back for X seconds, encoder rotations or feet,)
-turn 90 degrees 
+move forward( or back for X seconds, encoder rotations or feet,) untill flush with game pieces 
+turn X degrees 
+Move forward until can grab piece
+move back untill flush with scoring area
+move forward until limelight engages and scores
 
 <img width="768" alt="Untitled" src="https://user-images.githubusercontent.com/114313187/222925852-701b52c5-bbf9-4a7a-aa5d-04011900c54e.png">
