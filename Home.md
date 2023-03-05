@@ -85,13 +85,13 @@
  ### Pneumatic Connections
 | single/double solenoid | Function(s) | Pneumatic hub Port(s) | Software ID | 
 |------------------------|-----------|----------|-------------|
-| double solenoid | Raise/lower front arm 1| 0forward,1backward | front1 |
-| double solenoid | Raise/Lower front arm 2| 2forward,3backward | front2 |
-| double solenoid | Raise/Lower back arm 1 | 4forward,5backward | back1 |
-| double solenoid | raise/Lower back arm 2 | 6forward,7backward | back2 |
-| single solenoid | shift right side drive train | 11 | rightShift |
-| single solenoid | shift left side drive train | 13 | leftShift |
-| double solenoid | open/close claw | 9forward,10reverse | openAndClose |
+| double solenoid | Raise/lower front arm 1| n/a | front1 |
+| double solenoid | Raise/Lower front arm 2| n/a | front2 |
+| double solenoid | Raise/Lower back arm 1 | 8forward,9backward | back1 |
+| double solenoid | raise/Lower back arm 2 | 12forward,13backward | back2 |
+| double solenoid | shift right side drive train | 3forward,2backward | rightShift |
+| double solenoid | shift left side drive train | 1forward,0backward | leftShift |
+| double solenoid | open/close claw | 4forward,5reverse | openAndClose |
 
   ## Physical layout drawing
 
